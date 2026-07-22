@@ -1,0 +1,12 @@
+git la open project push pandrathu
+
+ folder la poi project la terminal open pannanu
+appram git ta intial pannanum -git init(prompt)
+file add panna-git add .
+
+commit panna -git commit -m "First Commit"
+error varala na next step
+again commit pannanum
+author identify panna -git config --global user.name "Thowfiq Rahuman"
+git config --global user.email "your_email@gmail.com"
+again commit
