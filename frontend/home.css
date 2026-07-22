@@ -1,0 +1,101 @@
+nav{
+
+background-color:rgb(89, 89, 95);
+width: 100%;
+padding-right: 10px;
+position:fixed;
+gap: 30px;
+margin-top: -20px;
+height: 90px;
+z-index: 10;
+justify-items: center;
+
+
+}
+nav ul{
+list-style: none;
+display: flex;
+margin-left: 560px;
+position: relative;
+top: 10px;
+right: 10px;
+margin-top: -95px;
+
+}
+
+
+ a{
+text-decoration: none;
+display: flex;
+font-size: 20px;
+color: #e9f1f1;
+margin-top: 10px;
+margin-left: 50px;
+}
+nav ul li a:hover {
+  color: #00ffff;
+}
+nav ul li a.active{
+
+color: #00cccc;
+
+}
+#logo{
+
+margin-right: 1200px;
+font-weight: bolder;
+font-size: 58px;
+margin-bottom: 30px;
+margin-top: -10px;
+padding-top: 20px;
+color: #00ffff;
+  text-shadow: 0 0 2px #00ffff,
+  0 0 4px #00ffff,
+  0 0 8px #00cccc;
+}
+ body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      
+      background:rgb(89, 89, 95);
+    }
+
+    video.fullscreen-bg {
+      position: relative;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      object-fit: cover;
+      z-index: -1;
+    }
+  #log{
+      height: 40px;
+      padding-left: 70px;
+      margin-top: -10px;
+    
+  }
+   .glow-log {
+  width: 150px;
+  filter: drop-shadow(0 0 5px #00ffff)
+          drop-shadow(0 0 10px #00ffff)
+          drop-shadow(0 0 105px #00cccc);
+}
+
+  #ll{
+ font-size: 18px;
+    margin-top: -10px;
+    color: #10dede;
+  padding: 8px 16px;
+  border: 2px solid #f5ebeb;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: 0.3s ease;
+
+
+  }
+  #ll:hover{
+background-color:#00ffff33;
+
+  }

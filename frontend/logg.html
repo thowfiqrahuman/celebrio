@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Animated Login Form</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      background-image: url("https://assets.designtemplate.io/images/Luxurious%20Glowing%20Event%20Background%20Video-HD.webp");
+      background-repeat: no-repeat;
+      background-size: cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .login-box {
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 20px;
+      padding: 40px;
+      width: 320px;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      animation: popIn 1s ease forwards;
+      transform: scale(0.7);
+      opacity: 0;
+    }
+
+    @keyframes popIn {
+      to {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    .login-box h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #fff;
+      text-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+
+    .login-box input {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.3);
+      color: #fff;
+      font-size: 14px;
+    }
+
+    .login-box input::placeholder {
+      color: #eee;
+    }
+
+    .login-box button {
+      width: 100%;
+      padding: 12px;
+      background: #ffffff;
+      color: #333;
+      border: none;
+      border-radius: 10px;
+      margin-top: 15px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .login-box button:hover {
+      background: #ff4081;
+      color: white;
+    }
+
+    .login-box p {
+      text-align: center;
+      margin-top: 15px;
+      font-size: 14px;
+      color: #fff;
+    }
+
+    .login-box a {
+      color: #fff;
+      text-decoration: underline;
+    }
+
+    .bubbles {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      z-index: -1;
+    }
+
+    .bubbles span {
+      position: absolute;
+      display: block;
+      width: 20px;
+      height: 20px;
+      background: rgba(255, 255, 255, 0.2);
+      animation: rise 20s linear infinite;
+      bottom: -60px;
+      border-radius: 50%;
+    }
+
+    .bubbles span:nth-child(1) {
+      left: 10%;
+      animation-duration: 12s;
+    }
+    .bubbles span:nth-child(2) {
+      left: 20%;
+      animation-duration: 15s;
+    }
+    .bubbles span:nth-child(3) {
+      left: 25%;
+      animation-duration: 10s;
+    }
+    .bubbles span:nth-child(4) {
+      left: 40%;
+      animation-duration: 18s;
+    }
+    .bubbles span:nth-child(5) {
+      left: 55%;
+      animation-duration: 14s;
+    }
+    .bubbles span:nth-child(6) {
+      left: 70%;
+      animation-duration: 11s;
+    }
+    .bubbles span:nth-child(7) {
+      left: 85%;
+      animation-duration: 13s;
+    }
+
+    @keyframes rise {
+      0% {
+        transform: translateY(0);
+      }
+      100% {
+        transform: translateY(-1200px) rotate(360deg);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Animated background -->
+  <div class="bubbles">
+    <span></span><span></span><span></span>
+    <span></span><span></span><span></span>
+    <span></span>
+  </div>
+
+  <!-- Login Box -->
+  <div class="login-box">
+   <h2>Login Form</h2>
+  <form id="loginForm">
+    <input type="text" id="email" placeholder="Email" required /><br>
+    <input type="password" id="password" placeholder="Password" required /><br>
+    <button type="submit">Login</button>
+  </form>
+
+    <p>Don't have an account? <a href="sign.html">Sign Up</a></p>
+  </div>
+<script src="loggg.js"></script>
+</body>
+</html>
+

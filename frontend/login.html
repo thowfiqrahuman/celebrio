@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Animated Login - Man & Suitcase</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: linear-gradient(to right, #f9f9f9, #e0e0e0);
+      height: 100vh;
+      overflow: hidden;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .scene {
+      position: relative;
+      width: 100%;
+      height: 100%;
+    }
+
+    .man {
+      position: absolute;
+      bottom: 0;
+      left: -150px;
+      width: 120px;
+      animation: walkIn 4s forwards ease-in-out;
+      z-index: 2;
+    }
+
+    @keyframes walkIn {
+      0% { left: -150px; }
+      100% { left: 30%; }
+    }
+
+    .suitcase {
+      position: absolute;
+      bottom: 0;
+      left: 34%;
+      width: 80px;
+      height: 60px;
+      background: #5e381a;
+      border-radius: 10px;
+      box-shadow: inset 0 0 5px #000;
+      opacity: 0;
+      transform: scaleY(0);
+      z-index: 1;
+      animation: dropCase 1s forwards ease-out;
+      animation-delay: 4s;
+    }
+
+    @keyframes dropCase {
+      to {
+        opacity: 1;
+        transform: scaleY(1);
+      }
+    }
+
+    .form-container {
+      position: absolute;
+      top: 55%;
+      left: 50%;
+      transform: translate(-50%, -50%) scale(0);
+      width: 320px;
+      background: white;
+      border-radius: 15px;
+      padding: 25px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      z-index: 5;
+      opacity: 0;
+      animation: popUp 1s forwards ease-out;
+      animation-delay: 5.5s;
+    }
+
+    @keyframes popUp {
+      to {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 1;
+      }
+    }
+
+    .form-container h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .form-container input {
+      width: 100%;
+      padding: 12px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+
+    .form-container button {
+      width: 100%;
+      padding: 12px;
+      background: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .form-container button:hover {
+      background: #3e8e41;
+    }
+
+    /* Optional: floor */
+    .ground {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      height: 100px;
+      background: #ccc;
+    }
+  </style>
+</head>
+<body>
+  <div class="visme_d" 
+  data-title="Webinar Registration Form" 
+  data-url="g7ddqxx0-untitled-project?fullPage=true" 
+  data-domain="forms"
+  data-form-id="133190">
+</div>
+<script src="https://static-bundles.visme.co/forms/vismeforms-embed.js"></script>
+
+
+</body>
+</html>
